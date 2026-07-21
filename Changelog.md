@@ -1,3 +1,9 @@
+> [🇨🇳 中文](Changelog-zh-CN) | [🇺🇸 English](Changelog)
+
+[Home](Home) · [Store](Store) · [Troubleshooting](Troubleshooting)
+
+---
+
 # Changelog
 
 Release history for Skins Pro.

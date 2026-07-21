@@ -1,3 +1,9 @@
+> [🇨🇳 中文](Home-zh-CN) | [🇺🇸 English](Home)
+
+[Store](Store) · [Troubleshooting](Troubleshooting) · [Changelog](Changelog)
+
+---
+
 # Skins Pro — Wiki
 
 Welcome to the Skins Pro wiki! This guide covers features, usage, configuration, skin development, and code development.

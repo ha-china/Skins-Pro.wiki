@@ -1,3 +1,9 @@
+> [🇨🇳 中文](Store-zh-CN) | [🇺🇸 English](Store)
+
+[Home](Home) · [Troubleshooting](Troubleshooting) · [Changelog](Changelog)
+
+---
+
 # Skin Store
 
 The built-in skin store lets you download and install community skins directly from the card editor.

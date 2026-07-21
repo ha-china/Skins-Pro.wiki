@@ -1,3 +1,9 @@
+> [🇨🇳 中文](Troubleshooting-zh-CN) | [🇺🇸 English](Troubleshooting)
+
+[Home](Home) · [Store](Store) · [Changelog](Changelog)
+
+---
+
 # Troubleshooting
 
 Common issues and solutions when using Skins Pro.

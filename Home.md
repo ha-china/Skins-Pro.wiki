@@ -2,6 +2,11 @@
 
 Welcome to the Skins Pro wiki! This guide covers features, usage, configuration, skin development, and code development.
 
+> ⚠️ **Layout broken? First step: clear your browser cache.**  
+> Press `Ctrl+Shift+R` (Windows/Linux) or `Cmd+Shift+R` (Mac) to hard refresh.  
+> If that doesn't help, clear all cached data for your HA domain in browser settings.  
+> Skins Pro caches aggressively — cache issues are the #1 cause of visual glitches.
+
 ---
 
 ## Table of Contents
@@ -12,6 +17,9 @@ Welcome to the Skins Pro wiki! This guide covers features, usage, configuration,
 - [Skin Development](#skin-development)
 - [Code Development](#code-development)
 - [Contributing](#contributing)
+- [Troubleshooting](Troubleshooting)
+- [Store](Store)
+- [Changelog](Changelog)
 
 ---
 
